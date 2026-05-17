@@ -1,0 +1,110 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+.env
+.env.local
+
+# Node/Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.next/
+
+# Models and Large Files
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/downloads/
+clients/app/models/
+
+
+# Data and Exports
+Export/
+*.db
+*.sqlite
+*.sqlite3
+/data/
+/uploads/
+
+# Qdrant
+/qdrant_storage/
+/.qdrant/
+
+# Docker
+.dockerignore
+
+# Test and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Logging
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# IDE temporary files
+*.bak
+*.backup
+.swp
+.swo
+
+# Keep requirements and config files tracked
+!requirements.txt
+!package.json
+!docker-compose.yml
+!Dockerfile*
+!

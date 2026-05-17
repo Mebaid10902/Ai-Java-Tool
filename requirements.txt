@@ -1,0 +1,37 @@
+# Vector Database
+qdrant-client
+
+# Graph Database
+neo4j
+py2neo
+
+# Java Parsing
+javalang
+tree-sitter
+
+# Documentation Parsing
+python-docx
+PyPDF2
+pdfplumber
+markdown
+beautifulsoup4
+lxml
+python-frontmatter
+
+# Utilities
+pyyaml
+python-magic
+chardet
+requests
+
+# Async
+asyncio
+aiofiles
+
+docker 
+# Data Processing
+numpy
+pandas
+
+# Logging
+colorlog
