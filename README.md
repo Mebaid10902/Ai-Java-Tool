@@ -2,9 +2,6 @@
 
 An intelligent, enterprise-grade AI-powered copilot system for analyzing, understanding, and optimizing Java/Spring projects. Leveraging advanced AI/ML techniques including Graph Neural Networks (GNN), Reinforcement Learning (RL), and multi-modal document parsing.
 
-![Version](https://img.shields.io/badge/version-4.0-blue)
-![Python](https://img.shields.io/badge/python-3.9+-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ## 🎯 Features
 
